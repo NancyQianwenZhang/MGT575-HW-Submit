@@ -527,6 +527,7 @@
 /* ── Input area ───────────────────────────────────────────────────────────── */
 
 .chat-input-area {
+  position: relative;
   padding: 1rem 1.5rem 1.25rem;
   background: rgba(255, 255, 255, 0.03);
   backdrop-filter: blur(20px);
@@ -957,6 +958,100 @@
   color: rgba(255, 255, 255, 0.45);
   text-transform: uppercase;
   margin: 0 0 0.6rem 0.5rem;
+}
+
+.chat-msg.system {
+  background: rgba(99, 102, 241, 0.12);
+  border-color: rgba(99, 102, 241, 0.25);
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+.yt-play-video-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+  padding: 0.65rem 1rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+}
+.yt-play-video-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+.yt-play-video-thumb {
+  width: 120px;
+  height: 68px;
+  flex-shrink: 0;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.yt-play-video-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.yt-play-video-placeholder { font-size: 1.5rem; color: rgba(255, 255, 255, 0.5); }
+.yt-play-video-title {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.yt-generated-image-block {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-start;
+}
+.yt-generated-img {
+  max-width: 100%;
+  max-height: 320px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.yt-download-img-btn {
+  padding: 0.4rem 0.9rem;
+  background: rgba(99, 102, 241, 0.6);
+  border: 1px solid rgba(129, 140, 248, 0.4);
+  border-radius: 8px;
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.yt-download-img-btn:hover { background: rgba(99, 102, 241, 0.9); }
+.channel-data-chip {
+  background: rgba(239, 68, 68, 0.12);
+  border-color: rgba(239, 68, 68, 0.28);
+}
+.channel-data-chip .csv-chip-name { color: #fca5a5; }
+.channel-data-chip .csv-chip-meta { color: rgba(252, 165, 165, 0.6); }
+.channel-data-chip .csv-chip-remove { color: rgba(252, 165, 165, 0.5); }
+.channel-data-chip .csv-chip-remove:hover { color: #fca5a5; }
+.chat-json-drop-hint {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(99, 102, 241, 0.2);
+  font-weight: 600;
+  color: #fff;
+  font-size: 1rem;
+  pointer-events: none;
+  border-radius: 0 0 12px 12px;
 }
 
 /* ── Empty state ─────────────────────────────────────────────────────────── */
